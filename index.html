@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explore - Your Journey Starts Here</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://kit.fontawesome.com/a076d05399.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <nav class="navbar">
+          <a href="#" class="logo">E Explore</a>
+          <ul class="nav-links">
+            <li><a href="#">Destination</a></li>
+            <li><a href="#">Travel stories</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">About</a></li>
+          </ul>
+          <div class="nav-actions">
+            <a href="#">Sign In</a>
+            <a href="#" class="btn btn-outline">Explore more</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-img"></div>
+
+        <div class="container">
+          <h1>Your Journey Starts Here</h1>
+          <p>Discover unforgettable travel experience</p>
+          <button class="btn btn-primary">Explore</button>
+        </div>
+      </section>
+
+      <section class="search-section">
+        <div class="container">
+          <form class="search-bar">
+            <div class="input-group">
+              <label for="destination"> </label>
+              <input
+                type="text"
+                id="destination"
+                placeholder="Search your destination e.g., paris"
+              />
+            </div>
+            <div class="input-group">
+              <select id="budget">
+                <option value="soon">Budget</option>
+                <option value="1000">$1000</option>
+                <option value="2000">$2000</option>
+                <option value="3000">$3000</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary search-btn">
+              Search
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <section class="featured-destinations">
+        <div class="container">
+          <h2>Featured Destination</h2>
+          <div class="card-grid">
+            <div class="card">
+              <img
+                src="https://picsum.photos/seed/building1/400/300"
+                alt="Modern building in Kyoto"
+              />
+              <div class="card-content">
+                <h3>Kyoto, Tokyo</h3>
+                <p>
+                  We are looking for interned Senior Software Engineers to join
+                  our growing team. You will build and improve our...
+                </p>
+                <button class="btn btn-primary">Explore</button>
+              </div>
+            </div>
+            <div class="card">
+              <img
+                src="https://picsum.photos/seed/building2/400/300"
+                alt="Modern building in Kyoto"
+              />
+              <div class="card-content">
+                <h3>Kyoto, Tokyo</h3>
+                <p>
+                  We are looking for interned Senior Software Engineers to join
+                  our growing team. You will build and improve our...
+                </p>
+                <button class="btn btn-primary">Explore</button>
+              </div>
+            </div>
+            <div class="card">
+              <img
+                src="https://picsum.photos/seed/building3/400/300"
+                alt="Modern building in Kyoto"
+              />
+              <div class="card-content">
+                <h3>Kyoto, Tokyo</h3>
+                <p>
+                  We are looking for interned Senior Software Engineers to join
+                  our growing team. You will build and improve our...
+                </p>
+                <button class="btn btn-primary">Explore</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="stories">
+        <div class="container">
+          <h2>Stories from the Road</h2>
+          <div class="card-grid">
+            <div class="story-card">
+              <img
+                src="https://picsum.photos/seed/person1/100"
+                alt="Portrait of John Doe"
+                class="avatar"
+              />
+              <p>
+                "We are looking for interned Senior Software Engineers to join
+                our growing team. You will build and improve our core
+                platform..."
+              </p>
+              <h4>John Doe</h4>
+              <a href="#" class="read-more">Read full stories</a>
+            </div>
+            <div class="story-card">
+              <img
+                src="https://picsum.photos/seed/person2/100"
+                alt="Portrait of Jane Smith"
+                class="avatar"
+              />
+              <p>
+                "We are looking for interned Senior Software Engineers to join
+                our growing team. You will build and improve our core
+                platform..."
+              </p>
+              <h4>Jane Smith</h4>
+              <a href="#" class="read-more">Read full stories</a>
+            </div>
+            <div class="story-card">
+              <img
+                src="https://picsum.photos/seed/person3/100"
+                alt="Portrait of Alex Ray"
+                class="avatar"
+              />
+              <p>
+                "We are looking for interned Senior Software Engineers to join
+                our growing team. You will build and improve our core
+                platform..."
+              </p>
+              <h4>Alex Ray</h4>
+              <a href="#" class="read-more">Read full stories</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="popular-routes">
+        <div class="container">
+          <div class="head">
+            <h2>Explore Popular Routes</h2>
+          </div>
+
+          <div class="routes-grid">
+            <div class="route-item">
+              <img src="colosseum-getty.jpg" alt="colosseum-getty" />
+            </div>
+            <div class="route-item">
+              <img src="eiffel-tower.jpg" alt="eiffel-tower" />
+            </div>
+            <div class="route-item">
+              <img
+                src="perfect-reflection.jpg"
+                alt="perfect-reflection"
+              />
+            </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>&copy; 2025 company. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
